@@ -1,0 +1,53 @@
+# .gitignore
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor / IDE
+.vscode/*
+!.vscode/settings.json
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Test artifacts
+allure-results/
+allure-report/
+reports/
+screenshots/failed/
+videos/
+trace.zip
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Node / JS
+node_modules/
+
+# Large media
+*.mp4
+*.zip
+*.apk
+*.ipa
+
+# AI tool local state
+.cursor/
+.copilot/
